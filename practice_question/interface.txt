@@ -1,0 +1,24 @@
+interface home{
+    void kitchen();
+    void hall();
+    void bedroom();
+    }
+class Afra implements home{
+    public void kitchen(){
+        System.out.println("Biriyani");
+    }
+public void hall(){
+    System.out.println("Eat Briyani");
+    }
+    public void bedroom(){
+        System.out.println("Zzzzzzzzzzzzz");
+    }
+}
+public class Main{
+    public static void main(String args[]){
+        Afra a=new Afra();
+        a.kitchen();
+        a.hall();
+        a.bedroom();
+    }
+}

@@ -1,0 +1,32 @@
+class Parent{
+    public void hi(){
+        System.out.println("hi");
+    }
+}
+class Telephone{
+    public void call(){
+        System.out.println("Ring Ring"); 
+    }
+}
+class Phone extends Telephone{
+    public void camera(){
+         System.out.println("Selfie");
+    }
+}
+class SmartPhone extends Telephone{
+    public void game(){
+        System.out.println("Subway Surfers");
+    }
+}
+public class Main{
+    	public static void main(String[] args) {
+    	    Parent s=new Parent();
+    	    s.hi();
+    	    Phone p=new Phone();
+    	    p.call();
+    	    p.camera();
+    	    SmartPhone sp=new SmartPhone();
+    	    sp.call();
+    	    sp.game();
+    	}
+}

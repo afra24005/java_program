@@ -1,0 +1,16 @@
+class First{
+    public  void hi(){
+        System.out.print("hi in first");
+    }
+ }
+class second extends First{
+    public void hi(){
+        System.out.print("Hi in Second");
+    }
+}    
+public class Main{
+    public static void main(String args[]){
+        second sc=new second();
+        sc.hi();
+    }
+}   

@@ -1,0 +1,27 @@
+class Telephone{
+    public void call(){
+        System.out.println("Ring Ring"); 
+    }
+}
+class Phone extends Telephone{
+    public void camera(){
+         System.out.println("Selfie");
+    }
+}
+class SmartPhone extends Telephone{
+    public void game(){
+        System.out.println("Subway Surfers");
+    }
+}
+public class Main{
+    	public static void main(String[] args) {
+    	    System.out.println("app");
+    	    Phone p=new Phone();
+    	    p.call();
+    	    p.camera();
+    	    System.out.println("home");
+    	    SmartPhone sp=new SmartPhone();
+    	    sp.call();
+    	    sp.game();
+    	}
+}

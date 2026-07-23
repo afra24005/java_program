@@ -1,0 +1,11 @@
+public class Main{
+    int a=10;
+    Main(int a){
+        System.out.println("Parametert variable:"+a);
+        System.out.println("Global variable:"+a);
+    }
+    	public static void main(String[] args) {
+    	    Main m=new Main(5);
+    	    //Main m1=new Main();
+    }
+}
