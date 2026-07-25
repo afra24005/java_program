@@ -1,0 +1,43 @@
+ import java.util.Arrays;
+ import java.util.Scanner;
+ public class Main {
+    public static void 
+main(String[] args) {
+        Scanner sc = new 
+Scanner(System.in);
+        int n = 
+sc.nextInt();
+      
+        if (n < 0 || n > 
+100) {
+            
+System.out.println("Invalid 
+Input");
+            return;
+        }
+        int[] teamA = new 
+int[n];
+        
+        for (int i = 0; i < 
+n; i++) {
+            teamA[i] = 
+sc.nextInt();
+            if (teamA[i] != 
+0 && teamA[i] != 1) {
+                
+System.out.println("Invalid 
+Input");
+                return;
+            }
+        }
+        
+        int[] teamB = 
+Arrays.copyOf(teamA, n);
+      
+        for (int value : 
+teamB) {
+            
+System.out.println(value);
+        }
+    }
+ }

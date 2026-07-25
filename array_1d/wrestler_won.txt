@@ -1,0 +1,51 @@
+ import java.util.*;
+ public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int first = 0, second = 0;
+        StringBuilder a = new StringBuilder();
+        StringBuilder b = new StringBuilder();
+        int last = 0;
+        for (int i = 0; i < n; i++) {
+            int x = sc.nextInt();
+            if (x > 0) {
+                first += x;
+                a.append(x).append(" ");
+                last = 1;
+            } else {
+                second += -x;
+                b.append(-x).append(" ");
+                last = 2;
+            }
+        }
+        if (first > second) {
+            System.out.println("first");
+        } else if (second > first) {
+            System.out.println("second");
+        } else {
+            String[] x = 
+a.toString().trim().split(" ");
+            String[] y = 
+b.toString().trim().split(" ");
+            int result = 0;
+            for (int i = 0; i < 
+Math.min(x.length, y.length); i++) {
+                int p = Integer.parseInt(x[i]);
+                int q = Integer.parseInt(y[i]);
+                if (p != q) {
+                    result = p > q ? 1 : 2;
+                    break;
+                }
+            }
+            if (result == 0) {
+                if (x.length != y.length)
+                    result = x.length > y.length 
+? 1 : 2;
+                else
+                    result = last;
+             }
+ System.out.println(result == 1 ; 
+"first" : "second");
+        }
+    

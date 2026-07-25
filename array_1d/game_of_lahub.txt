@@ -1,0 +1,26 @@
+ import java.util.*;
+ public class Main {
+ public static void main(String[] args) {
+ Scanner sc = new Scanner(System.in);
+ int n = sc.nextInt();
+ int ones = 0;
+ int first = sc.nextInt();
+ int current = (first == 0) ? 1 : -1;
+ int best = current;
+ if (first == 1) ones++;
+ for (int i = 1; i < n; i++) {
+ int x = sc.nextInt();
+ if (x == 1) {
+ ones++;
+ current = Math.max(-1, current - 
+1);
+ 1);
+ }
+ } else {
+ current = Math.max(1, current + 
+}
+ best = Math.max(best, current);
+ }
+ System.out.println(ones + best);
+ }
+}
