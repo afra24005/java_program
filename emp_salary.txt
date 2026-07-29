@@ -1,0 +1,25 @@
+class Book {
+	String name;
+	int salary;
+	Book(String name,int salary) {
+		this.name=name;
+		this.salary=salary;
+	}
+	public void display() {
+		System.out.println("Employee name:"+name);
+		System.out.println("Employee salary:"+salary);
+	}
+}
+public class Main {
+	public static void main(String[]args) {
+	    Book b=new Book("Rahul",400000);
+	     Book b1=new Book("kavin",820000);
+	      Book b2=new Book("sahul",440000);
+	      	System.out.println("Employee1 Details");
+	      	b.display();
+	      		System.out.println("Employee2 Details");
+	      	b1.display();
+	      		System.out.println("Employee3 Details");
+	      	b2.display();
+	}
+}

@@ -1,0 +1,17 @@
+class Book {
+	String Title;
+	int Price;
+	Book(String Title,int Price) {
+		this.Title=Title;
+		this.Price=Price;
+	}
+	public void display() {
+		System.out.print(Title+" "+Price);
+	}
+}
+public class Main {
+	public static void main(String[]args) {
+	    Book b=new Book("Java",450);
+	    b.display();
+	}
+}
